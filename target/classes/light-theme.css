@@ -1,0 +1,272 @@
+/* 浅色主题样式 */
+.root {
+    -fx-font-family: "Microsoft YaHei", "SimHei", sans-serif;
+    -fx-background-color: #f5f5f5;
+}
+
+/* 侧边栏 */
+.sidebar {
+    -fx-background-color: #2c3e50;
+    -fx-padding: 0;
+}
+
+.sidebar .jfx-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ecf0f1;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 12 20 12 20;
+    -fx-pref-width: 220;
+    -fx-background-radius: 0;
+}
+
+.sidebar .jfx-button:hover {
+    -fx-background-color: #34495e;
+}
+
+.sidebar .jfx-button:focused {
+    -fx-background-color: #3498db;
+}
+
+/* 顶部标题栏 */
+.header-bar {
+    -fx-background-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 4, 0, 0, 2);
+    -fx-padding: 8 20 8 20;
+}
+
+/* 卡片样式 */
+.card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 8, 0, 0, 2);
+    -fx-padding: 20;
+}
+
+/* 登录卡片 */
+.login-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 20, 0, 0, 8);
+    -fx-padding: 40;
+    -fx-min-width: 420;
+    -fx-max-width: 420;
+}
+
+.login-background {
+    -fx-background-color: linear-gradient(to bottom right, #2c3e50, #3498db);
+}
+
+/* 统计卡片 */
+.stat-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0, 0, 2);
+    -fx-padding: 16;
+    -fx-min-width: 180;
+    -fx-alignment: CENTER;
+}
+
+.stat-card .stat-number {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.stat-card .stat-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #7f8c8d;
+}
+
+/* 表格样式 */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 6;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 6;
+}
+
+.table-view .column-header {
+    -fx-background-color: #f8f9fa;
+    -fx-border-color: transparent #e0e0e0 #e0e0e0 transparent;
+    -fx-padding: 8 12 8 12;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.table-view .table-row-cell {
+    -fx-border-color: transparent transparent #f0f0f0 transparent;
+    -fx-padding: 4 0 4 0;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #e3f2fd;
+}
+
+.table-view .table-row-cell:selected .text {
+    -fx-fill: #2c3e50;
+}
+
+/* 按钮样式 */
+.jfx-button {
+    -fx-font-size: 13px;
+    -fx-background-radius: 4;
+    -fx-padding: 8 16 8 16;
+}
+
+.jfx-button.primary {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+.jfx-button.primary:hover {
+    -fx-background-color: #2980b9;
+}
+
+.jfx-button.success {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+}
+
+.jfx-button.success:hover {
+    -fx-background-color: #219a52;
+}
+
+.jfx-button.danger {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+}
+
+.jfx-button.danger:hover {
+    -fx-background-color: #c0392b;
+}
+
+.jfx-button.warning {
+    -fx-background-color: #f39c12;
+    -fx-text-fill: white;
+}
+
+.jfx-button.warning:hover {
+    -fx-background-color: #d68910;
+}
+
+/* 文本框样式 */
+.jfx-text-field, .jfx-password-field, .jfx-text-area {
+    -fx-font-size: 14px;
+    -fx-padding: 10 8 10 8;
+}
+
+.jfx-combo-box {
+    -fx-font-size: 14px;
+}
+
+/* 对话框样式 */
+.dialog-container {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-padding: 24;
+    -fx-min-width: 500;
+}
+
+.dialog-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* 通知栏 */
+.notification-bar {
+    -fx-background-color: #34495e;
+    -fx-padding: 10 16 10 16;
+    -fx-background-radius: 4;
+}
+
+.notification-bar .label {
+    -fx-text-fill: #ecf0f1;
+    -fx-font-size: 13px;
+}
+
+.notification-bar.success {
+    -fx-background-color: #27ae60;
+}
+
+.notification-bar.warning {
+    -fx-background-color: #f39c12;
+}
+
+.notification-bar.error {
+    -fx-background-color: #e74c3c;
+}
+
+.notification-bar.info {
+    -fx-background-color: #3498db;
+}
+
+/* 图表样式 */
+.chart {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-padding: 16;
+}
+
+.chart-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* 搜索栏 */
+.search-bar {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 6;
+    -fx-padding: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 4, 0, 0, 1);
+}
+
+/* 分页 */
+.pagination-bar {
+    -fx-padding: 10 0 10 0;
+    -fx-alignment: CENTER;
+}
+
+/* 评分星标 */
+.star-rating .star {
+    -fx-font-size: 18px;
+    -fx-text-fill: #bdc3c7;
+}
+
+.star-rating .star.filled {
+    -fx-text-fill: #f39c12;
+}
+
+/* 图书封面 */
+.book-cover {
+    -fx-background-color: #ecf0f1;
+    -fx-background-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 6, 0, 0, 2);
+}
+
+/* 标签 */
+.tag {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-background-radius: 3;
+    -fx-padding: 3 8 3 8;
+    -fx-font-size: 11px;
+}
+
+.tag.success {
+    -fx-background-color: #27ae60;
+}
+
+.tag.warning {
+    -fx-background-color: #f39c12;
+}
+
+.tag.danger {
+    -fx-background-color: #e74c3c;
+}
